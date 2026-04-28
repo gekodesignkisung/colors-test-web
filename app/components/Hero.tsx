@@ -11,7 +11,7 @@ const LOGOS = [
 
 export default function Hero() {
   return (
-    <section className="hero-bg relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+    <section className="hero-bg relative overflow-hidden pt-24 pb-12 md:pt-28 md:pb-16">
       <div className="absolute inset-0 hero-grid pointer-events-none" />
 
       <div
@@ -41,7 +41,7 @@ export default function Hero() {
 
       <div className="max-w-container mx-auto px-6 relative">
         <div
-          className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-8 fade-up border hero-badge-shimmer"
+          className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-6 fade-up border hero-badge-shimmer"
           style={{ borderColor: "rgba(132,206,255,0.25)" }}
         >
           <span className="relative flex w-2 h-2">
@@ -74,7 +74,7 @@ export default function Hero() {
         </div>
 
         <h1
-          className="text-5xl md:text-7xl lg:text-[88px] font-extrabold tracking-tight leading-[1.05] mb-8 fade-up"
+          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] mb-5 fade-up"
           style={{ animationDelay: "0.1s", color: "#ffffff" }}
         >
           코르카는 <span className="hero-text-gradient">AI 기술</span>로
@@ -83,7 +83,7 @@ export default function Hero() {
         </h1>
 
         <p
-          className="text-lg md:text-xl leading-relaxed max-w-2xl mb-12 fade-up"
+          className="text-base md:text-lg leading-relaxed max-w-2xl mb-8 fade-up"
           style={{ animationDelay: "0.2s", color: "rgba(237,239,239,0.72)" }}
         >
           AI 기술로 새로운 가능성을 열고
@@ -149,7 +149,7 @@ export default function Hero() {
         </div>
 
         <div
-          className="mt-24 grid grid-cols-3 gap-6 md:gap-12 max-w-2xl fade-up"
+          className="mt-14 grid grid-cols-3 gap-6 md:gap-12 max-w-2xl fade-up"
           style={{ animationDelay: "0.4s" }}
         >
           {[
@@ -176,7 +176,7 @@ export default function Hero() {
                 }}
               />
               <div
-                className="text-3xl md:text-5xl font-extrabold mb-2 tracking-tight"
+                className="text-2xl md:text-4xl font-extrabold mb-2 tracking-tight"
                 style={{ color: "#ffffff" }}
               >
                 {s.metric}
@@ -196,7 +196,7 @@ export default function Hero() {
       </div>
 
       <div
-        className="relative mt-24 py-6 overflow-hidden"
+        className="relative mt-16 py-5 overflow-hidden"
         style={{
           borderTop: "1px solid rgba(255,255,255,0.06)",
           borderBottom: "1px solid rgba(255,255,255,0.06)",
