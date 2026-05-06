@@ -4,109 +4,120 @@
 
 :root {
   /* Surface */
-  --surface-page: oklch(0.991 0 89.9);
-  --surface-subtle: oklch(0.961 0 89.9);
-  --surface-card: oklch(1 0 89.9);
-  --surface-card-hover: oklch(0.949 0 89.9);
-  --surface-overlay: oklch(1 0 89.9);
-  --surface-inverse: oklch(0.15 0 89.9);
-  --surface-skeleton: oklch(0.931 0 89.9);
-  --surface-backdrop: rgba(3, 3, 3, 0.45);
-  --surface-item: rgba(238, 238, 238, 0);
-  --surface-item-hover: oklch(0.961 0 89.9);
-  --surface-item-pressed: oklch(0.919 0 89.9);
+  --surface-page: oklch(0.991 0.002 247.8);
+  --surface-subtle: oklch(0.960 0.003 247.9);
+  --surface-card: oklch(1.000 0.000 89.9);
+  --surface-card-hover: oklch(0.949 0.003 264.5);
+  --surface-overlay: oklch(1.000 0.000 89.9);
+  --surface-inverse: oklch(0.148 0.006 247.8);
+  --surface-skeleton: oklch(0.930 0.003 247.9);
+  --surface-backdrop: rgba(2, 3, 5, 0.45);
+  --surface-item: rgba(5, 110, 185, 0);
+  --surface-item-hover: oklch(0.959 0.009 247.9);
+  --surface-item-pressed: oklch(0.921 0.014 248.0);
   --surface-item-selected: oklch(0.929 0.022 250.2);
-  --surface-item-text-selected: oklch(0.15 0 89.9);
+  --surface-item-text-selected: oklch(0.150 0.000 89.9);
 
   /* Border */
-  --border-subtle: oklch(0.91 0 89.9);
-  --border-default: oklch(0.839 0 89.9);
-  --border-strong: oklch(0.699 0 89.9);
+  --border-subtle: oklch(0.910 0.003 264.5);
+  --border-default: oklch(0.841 0.005 247.9);
+  --border-strong: oklch(0.700 0.009 248.0);
   --border-focus: oklch(0.527 0.143 248.9);
-  --border-inverse: oklch(0.281 0 89.9);
+  --border-inverse: oklch(0.279 0.007 248.1);
 
   /* Text */
-  --text-primary: oklch(0.182 0 89.9);
-  --text-secondary: oklch(0.379 0 89.9);
-  --text-tertiary: oklch(0.531 0 89.9);
-  --text-disabled: oklch(0.63 0 89.9);
-  --text-inverse: oklch(0.961 0 89.9);
+  --text-primary: oklch(0.181 0.002 197.0);
+  --text-secondary: oklch(0.378 0.002 247.9);
+  --text-tertiary: oklch(0.531 0.002 247.9);
+  --text-disabled: oklch(0.630 0.003 264.5);
+  --text-inverse: oklch(0.961 0.002 247.8);
   --text-link: oklch(0.527 0.143 248.9);
   --text-link-hover: oklch(0.452 0.138 252.5);
-  --text-onAccent: oklch(1 0 89.9);
+  --text-onAccent: oklch(1.000 0.000 89.9);
 
   /* Action Primary */
   --action-primary-bg: oklch(0.527 0.143 248.9);
-  --action-primary-bg-hover: oklch(0.647 0.143 249);
+  --action-primary-bg-hover: oklch(0.647 0.143 249.0);
   --action-primary-bg-pressed: oklch(0.414 0.135 254.6);
-  --action-primary-bg-disabled: oklch(0.85 0.028 248.2);
-  --action-primary-text: oklch(1 0 89.9);
-  --action-primary-text-disabled: oklch(0.478 0 89.9);
+  --action-primary-bg-disabled: oklch(0.850 0.028 248.2);
+  --action-primary-text: oklch(1.000 0.000 89.9);
+  --action-primary-text-hover: oklch(1.000 0.000 89.9);
+  --action-primary-text-pressed: oklch(1.000 0.000 89.9);
+  --action-primary-text-disabled: oklch(0.000 0.000 0.0);
   --action-primary-border: oklch(0.527 0.143 248.9);
 
   /* Action Secondary */
-  --action-secondary-bg: oklch(0.96 0.009 78.3);
-  --action-secondary-bg-hover: oklch(0.92 0.013 82.4);
-  --action-secondary-bg-pressed: oklch(0.869 0.018 81.3);
-  --action-secondary-bg-disabled: oklch(0.961 0.003 106.4);
-  --action-secondary-text: oklch(0.182 0 89.9);
-  --action-secondary-text-disabled: oklch(0.478 0 89.9);
-  --action-secondary-border: oklch(0.68 0.024 80.6);
+  --action-secondary-bg: oklch(0.959 0.007 247.9);
+  --action-secondary-bg-hover: oklch(0.919 0.012 252.1);
+  --action-secondary-bg-pressed: oklch(0.870 0.015 251.2);
+  --action-secondary-bg-disabled: oklch(0.961 0.002 247.8);
+  --action-secondary-text: oklch(0.182 0.003 248.0);
+  --action-secondary-text-hover: oklch(0.182 0.003 248.0);
+  --action-secondary-text-pressed: oklch(0.182 0.003 248.0);
+  --action-secondary-text-disabled: oklch(0.480 0.003 228.8);
+  --action-secondary-border: oklch(0.681 0.019 245.5);
 
   /* Action Tertiary */
-  --action-tertiary-bg: oklch(0.92 0.017 248);
-  --action-tertiary-bg-hover: oklch(0.87 0.026 250);
+  --action-tertiary-bg: oklch(0.920 0.017 248.0);
+  --action-tertiary-bg-hover: oklch(0.870 0.026 250.0);
   --action-tertiary-bg-pressed: oklch(0.801 0.032 249.7);
-  --action-tertiary-bg-disabled: oklch(0.95 0.004 236.5);
-  --action-tertiary-text: oklch(0.182 0 89.9);
-  --action-tertiary-text-disabled: oklch(0.549 0 89.9);
-  --action-tertiary-border: oklch(0.65 0.026 248.2);
+  --action-tertiary-bg-disabled: oklch(0.950 0.004 236.5);
+  --action-tertiary-text: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-hover: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-pressed: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-disabled: oklch(0.551 0.003 228.8);
+  --action-tertiary-border: oklch(0.650 0.026 248.2);
 
   /* Action Ghost */
+  --action-ghost-bg: rgba(5, 110, 185, 0);
   --action-ghost-bg-hover: oklch(0.951 0.005 247.9);
   --action-ghost-text: oklch(0.527 0.143 248.9);
 
   /* Action Destructive */
-  --action-destructive-bg: oklch(0.48 0.137 20);
+  --action-destructive-bg: oklch(0.480 0.137 20.0);
   --action-destructive-bg-hover: oklch(0.549 0.137 19.9);
-  --action-destructive-bg-pressed: oklch(0.38 0.137 19.9);
+  --action-destructive-bg-pressed: oklch(0.380 0.137 19.9);
   --action-destructive-bg-disabled: oklch(0.801 0.037 20.1);
-  --action-destructive-text: oklch(1 0 89.9);
+  --action-destructive-text: oklch(1.000 0.000 89.9);
+  --action-destructive-text-hover: oklch(1.000 0.000 89.9);
+  --action-destructive-text-pressed: oklch(1.000 0.000 89.9);
+  --action-destructive-text-disabled: oklch(0.000 0.000 0.0);
 
   /* Input */
-  --input-bg: oklch(1 0 89.9);
+  --input-bg: oklch(1.000 0.000 89.9);
   --input-bg-focus: oklch(0.981 0.005 247.9);
-  --input-bg-disabled: oklch(0.961 0 89.9);
-  --input-border: oklch(0.839 0 89.9);
+  --input-bg-disabled: oklch(0.961 0.002 247.8);
+  --input-border: oklch(0.841 0.005 247.9);
   --input-border-focus: oklch(0.527 0.143 248.9);
-  --input-border-error: oklch(0.48 0.143 19.7);
-  --input-border-disabled: oklch(0.91 0 89.9);
-  --input-text: oklch(0.122 0 89.9);
-  --input-text-placeholder: oklch(0.62 0 89.9);
-  --input-text-disabled: oklch(0.62 0 89.9);
+  --input-border-error: oklch(0.480 0.143 19.7);
+  --input-border-disabled: oklch(0.909 0.002 247.8);
+  --input-text: oklch(0.121 0.004 245.5);
+  --input-text-placeholder: oklch(0.620 0.003 264.5);
+  --input-text-disabled: oklch(0.620 0.002 247.9);
 
   /* Brand */
   --brand-accent-bg: oklch(0.947 0.032 230.2);
   --brand-accent-bg-hover: oklch(0.906 0.052 237.7);
   --brand-solid-bg: oklch(0.527 0.143 248.9);
   --brand-solid-bg-hover: oklch(0.587 0.144 249.2);
+  --brand-solid-text: oklch(1.000 0.000 89.9);
   --brand-subtle-text: oklch(0.331 0.131 259.4);
-  --brand-muted-text: oklch(0.52 0.103 82.1);
+  --brand-muted-text: oklch(0.521 0.085 248.2);
 
   /* Feedback — Info */
   --feedback-info-bg: oklch(0.937 0.041 223.9);
   --feedback-info-bold: oklch(0.485 0.121 244.5);
   --feedback-info-border: oklch(0.739 0.086 240.4);
-  --feedback-info-text: oklch(0.268 0.104 259);
+  --feedback-info-text: oklch(0.268 0.104 259.0);
 
   /* Feedback — Success */
-  --feedback-success-bg: oklch(0.94 0.051 145.2);
-  --feedback-success-bold: oklch(0.48 0.143 144.9);
-  --feedback-success-border: oklch(0.74 0.101 144.9);
+  --feedback-success-bg: oklch(0.940 0.051 145.2);
+  --feedback-success-bold: oklch(0.480 0.143 144.9);
+  --feedback-success-border: oklch(0.740 0.101 144.9);
   --feedback-success-text: oklch(0.268 0.091 142.5);
 
   /* Feedback — Warning */
-  --feedback-warning-bg: oklch(0.933 0.06 79.1);
+  --feedback-warning-bg: oklch(0.933 0.060 79.1);
   --feedback-warning-bold: oklch(0.683 0.153 65.3);
   --feedback-warning-border: oklch(0.739 0.114 71.9);
   --feedback-warning-text: oklch(0.257 0.105 29.2);
@@ -118,136 +129,149 @@
   --feedback-error-text: oklch(0.287 0.118 29.2);
 
   /* Nav */
-  --nav-bg: oklch(1 0 89.9);
-  --nav-border: oklch(0.91 0 89.9);
-  --nav-item-bg-hover: oklch(0.94 0 89.9);
+  --nav-bg: oklch(1.000 0.000 89.9);
+  --nav-border: oklch(0.909 0.015 251.2);
+  --nav-item-bg: rgba(5, 110, 185, 0);
+  --nav-item-bg-hover: oklch(0.939 0.032 242.4);
   --nav-item-bg-active: oklch(0.906 0.052 237.7);
-  --nav-item-text: oklch(0.402 0 89.9);
+  --nav-item-text: oklch(0.400 0.029 250.5);
   --nav-item-text-active: oklch(0.527 0.143 248.9);
 
   /* Dataviz */
   --dataviz-1: oklch(0.527 0.143 248.9);
-  --dataviz-2: oklch(0.833 0.172 82.1);
+  --dataviz-2: oklch(0.527 0.143 248.9);
   --dataviz-3: oklch(0.527 0.143 248.9);
   --dataviz-4: oklch(0.551 0.121 339.2);
-  --dataviz-5: oklch(0.55 0.122 38.9);
-  --dataviz-6: oklch(0.55 0.114 97.4);
+  --dataviz-5: oklch(0.550 0.122 38.9);
+  --dataviz-6: oklch(0.550 0.114 97.4);
 }
 
 .dark {
-  --surface-page: oklch(0.13 0 90);
-  --surface-subtle: oklch(0.18 0 90);
-  --surface-card: oklch(0.22 0 90);
-  --surface-card-hover: oklch(0.26 0 90);
-  --surface-overlay: oklch(0.3 0 90);
-  --surface-inverse: oklch(0.92 0 90);
-  --surface-skeleton: oklch(0.301 0 89.9);
-  --surface-backdrop: rgba(0, 0, 0, 0.6);
-  --surface-item: rgba(238, 238, 238, 0);
-  --surface-item-hover: oklch(0.341 0 89.9);
-  --surface-item-pressed: oklch(0.42 0 89.9);
-  --surface-item-selected: oklch(0.386 0.123 254);
-  --surface-item-text-selected: oklch(0.92 0 90);
+  --surface-page: oklch(0.991 0.002 247.8);
+  --surface-subtle: oklch(0.960 0.003 247.9);
+  --surface-card: oklch(1.000 0.000 89.9);
+  --surface-card-hover: oklch(0.949 0.003 264.5);
+  --surface-overlay: oklch(1.000 0.000 89.9);
+  --surface-inverse: oklch(0.148 0.006 247.8);
+  --surface-skeleton: oklch(0.930 0.003 247.9);
+  --surface-backdrop: rgba(2, 3, 5, 0.45);
+  --surface-item: rgba(5, 110, 185, 0);
+  --surface-item-hover: oklch(0.959 0.009 247.9);
+  --surface-item-pressed: oklch(0.921 0.014 248.0);
+  --surface-item-selected: oklch(0.929 0.022 250.2);
+  --surface-item-text-selected: oklch(0.150 0.000 89.9);
 
-  --border-subtle: oklch(0.35 0 90);
-  --border-default: oklch(0.35 0 90);
-  --border-strong: oklch(0.42 0 90);
-  --border-focus: oklch(0.68 0.143 249);
-  --border-inverse: oklch(0.75 0 90);
+  --border-subtle: oklch(0.910 0.003 264.5);
+  --border-default: oklch(0.841 0.005 247.9);
+  --border-strong: oklch(0.700 0.009 248.0);
+  --border-focus: oklch(0.527 0.143 248.9);
+  --border-inverse: oklch(0.279 0.007 248.1);
 
-  --text-primary: oklch(0.92 0 90);
-  --text-secondary: oklch(0.78 0 90);
-  --text-tertiary: oklch(0.68 0 90);
-  --text-disabled: oklch(0.478 0 89.9);
-  --text-inverse: oklch(0.15 0 90);
-  --text-link: oklch(0.84 0.097 234);
-  --text-link-hover: oklch(0.8 0.108 248);
-  --text-onAccent: oklch(1 0 90);
+  --text-primary: oklch(0.181 0.002 197.0);
+  --text-secondary: oklch(0.378 0.002 247.9);
+  --text-tertiary: oklch(0.531 0.002 247.9);
+  --text-disabled: oklch(0.480 0.003 228.8);
+  --text-inverse: oklch(0.961 0.002 247.8);
+  --text-link: oklch(0.527 0.143 248.9);
+  --text-link-hover: oklch(0.452 0.138 252.5);
+  --text-onAccent: oklch(1.000 0.000 89.9);
 
-  --action-primary-bg: oklch(0.58 0.143 249);
-  --action-primary-bg-hover: oklch(0.77 0.129 242);
-  --action-primary-bg-pressed: oklch(0.44 0.128 255);
-  --action-primary-bg-disabled: oklch(0.3 0.008 256);
-  --action-primary-text: oklch(0.5 0 90);
-  --action-primary-text-disabled: oklch(0.6 0 90);
-  --action-primary-border: oklch(0.48 0.071 248);
+  --action-primary-bg: oklch(0.527 0.143 248.9);
+  --action-primary-bg-hover: oklch(0.647 0.143 249.0);
+  --action-primary-bg-pressed: oklch(0.414 0.135 254.6);
+  --action-primary-bg-disabled: oklch(0.850 0.028 248.2);
+  --action-primary-text: oklch(1.000 0.000 89.9);
+  --action-primary-text-hover: oklch(1.000 0.000 89.9);
+  --action-primary-text-pressed: oklch(1.000 0.000 89.9);
+  --action-primary-text-disabled: oklch(0.000 0.000 0.0);
+  --action-primary-border: oklch(0.527 0.143 248.9);
 
-  --action-secondary-bg: oklch(0.244 0.078 39.2);
-  --action-secondary-bg-hover: oklch(0.315 0.098 40.5);
-  --action-secondary-bg-pressed: oklch(0.387 0.109 45.7);
-  --action-secondary-bg-disabled: oklch(0.202 0.042 81);
-  --action-secondary-text: oklch(0.92 0 90);
-  --action-secondary-text-disabled: oklch(0.6 0 90);
-  --action-secondary-border: oklch(0.42 0.007 85);
+  --action-secondary-bg: oklch(0.251 0.103 260.2);
+  --action-secondary-bg-hover: oklch(0.324 0.129 259.6);
+  --action-secondary-bg-pressed: oklch(0.392 0.143 257.7);
+  --action-secondary-bg-disabled: oklch(0.200 0.037 250.0);
+  --action-secondary-text: oklch(0.182 0.003 248.0);
+  --action-secondary-text-hover: oklch(0.182 0.003 248.0);
+  --action-secondary-text-pressed: oklch(0.182 0.003 248.0);
+  --action-secondary-text-disabled: oklch(0.480 0.003 228.8);
+  --action-secondary-border: oklch(0.681 0.019 245.5);
 
   --action-tertiary-bg: oklch(0.272 0.128 262.2);
   --action-tertiary-bg-hover: oklch(0.347 0.153 261.3);
   --action-tertiary-bg-pressed: oklch(0.417 0.168 259.8);
   --action-tertiary-bg-disabled: oklch(0.221 0.034 248.1);
-  --action-tertiary-text: oklch(0.92 0 90);
-  --action-tertiary-text-disabled: oklch(0.6 0 90);
-  --action-tertiary-border: oklch(0.42 0.007 240);
+  --action-tertiary-text: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-hover: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-pressed: oklch(0.182 0.003 248.0);
+  --action-tertiary-text-disabled: oklch(0.551 0.003 228.8);
+  --action-tertiary-border: oklch(0.650 0.026 248.2);
 
-  --action-ghost-bg-hover: oklch(0.221 0.028 247);
-  --action-ghost-text: oklch(0.84 0.097 234);
+  --action-ghost-bg: rgba(5, 110, 185, 0);
+  --action-ghost-bg-hover: oklch(0.221 0.028 247.0);
+  --action-ghost-text: oklch(0.527 0.143 248.9);
 
-  --action-destructive-bg: oklch(0.58 0.137 20);
-  --action-destructive-bg-hover: oklch(0.7 0.145 20);
-  --action-destructive-bg-pressed: oklch(0.44 0.13 20);
-  --action-destructive-bg-disabled: oklch(0.3 0.01 27);
-  --action-destructive-text: oklch(0.5 0 90);
+  --action-destructive-bg: oklch(0.480 0.137 20.0);
+  --action-destructive-bg-hover: oklch(0.549 0.137 19.9);
+  --action-destructive-bg-pressed: oklch(0.380 0.137 19.9);
+  --action-destructive-bg-disabled: oklch(0.801 0.037 20.1);
+  --action-destructive-text: oklch(1.000 0.000 89.9);
+  --action-destructive-text-hover: oklch(1.000 0.000 89.9);
+  --action-destructive-text-pressed: oklch(1.000 0.000 89.9);
+  --action-destructive-text-disabled: oklch(0.000 0.000 0.0);
 
-  --input-bg: oklch(0.2 0 90);
-  --input-bg-focus: oklch(0.22 0.002 197);
-  --input-bg-disabled: oklch(0.18 0 90);
-  --input-border: oklch(0.35 0 90);
-  --input-border-focus: oklch(0.48 0.071 248);
-  --input-border-error: oklch(0.48 0.071 20);
-  --input-border-disabled: oklch(0.35 0 90);
-  --input-text: oklch(0.92 0 90);
-  --input-text-placeholder: oklch(0.68 0 90);
-  --input-text-disabled: oklch(0.6 0 90);
+  --input-bg: oklch(1.000 0.000 89.9);
+  --input-bg-focus: oklch(0.981 0.005 247.9);
+  --input-bg-disabled: oklch(0.961 0.002 247.8);
+  --input-border: oklch(0.841 0.005 247.9);
+  --input-border-focus: oklch(0.527 0.143 248.9);
+  --input-border-error: oklch(0.480 0.143 19.7);
+  --input-border-disabled: oklch(0.909 0.002 247.8);
+  --input-text: oklch(0.121 0.004 245.5);
+  --input-text-placeholder: oklch(0.620 0.003 264.5);
+  --input-text-disabled: oklch(0.620 0.002 247.9);
 
-  --brand-accent-bg: oklch(0.254 0.127 263);
-  --brand-accent-bg-hover: oklch(0.325 0.148 261.8);
-  --brand-solid-bg: oklch(0.58 0.143 249);
-  --brand-solid-bg-hover: oklch(0.73 0.145 248);
-  --brand-subtle-text: oklch(0.72 0.13 249.2);
-  --brand-muted-text: oklch(0.699 0.085 81.5);
+  --brand-accent-bg: oklch(0.947 0.032 230.2);
+  --brand-accent-bg-hover: oklch(0.906 0.052 237.7);
+  --brand-solid-bg: oklch(0.527 0.143 248.9);
+  --brand-solid-bg-hover: oklch(0.587 0.144 249.2);
+  --brand-solid-text: oklch(1.000 0.000 89.9);
+  --brand-subtle-text: oklch(0.720 0.130 249.2);
+  --brand-muted-text: oklch(0.701 0.072 248.9);
 
-  --feedback-info-bg: oklch(0.22 0.021 224);
-  --feedback-info-bold: oklch(0.55 0.121 245);
-  --feedback-info-border: oklch(0.42 0.026 242);
-  --feedback-info-text: oklch(0.62 0.094 260);
+  --feedback-info-bg: oklch(0.937 0.041 223.9);
+  --feedback-info-bold: oklch(0.485 0.121 244.5);
+  --feedback-info-border: oklch(0.739 0.086 240.4);
+  --feedback-info-text: oklch(0.268 0.104 259.0);
 
-  --feedback-success-bg: oklch(0.22 0.026 145);
-  --feedback-success-bold: oklch(0.55 0.142 145);
-  --feedback-success-border: oklch(0.42 0.031 145);
-  --feedback-success-text: oklch(0.62 0.082 142);
+  --feedback-success-bg: oklch(0.940 0.051 145.2);
+  --feedback-success-bold: oklch(0.480 0.143 144.9);
+  --feedback-success-border: oklch(0.740 0.101 144.9);
+  --feedback-success-text: oklch(0.268 0.091 142.5);
 
-  --feedback-warning-bg: oklch(0.22 0.031 80);
-  --feedback-warning-bold: oklch(0.7 0.153 65);
-  --feedback-warning-border: oklch(0.42 0.035 72);
-  --feedback-warning-text: oklch(0.61 0.094 29);
+  --feedback-warning-bg: oklch(0.933 0.060 79.1);
+  --feedback-warning-bold: oklch(0.683 0.153 65.3);
+  --feedback-warning-border: oklch(0.739 0.114 71.9);
+  --feedback-warning-text: oklch(0.257 0.105 29.2);
 
-  --feedback-error-bg: oklch(0.22 0.018 19);
-  --feedback-error-bold: oklch(0.55 0.158 20);
-  --feedback-error-border: oklch(0.42 0.035 21);
-  --feedback-error-text: oklch(0.64 0.106 29);
+  --feedback-error-bg: oklch(0.929 0.036 22.1);
+  --feedback-error-bold: oklch(0.481 0.157 19.8);
+  --feedback-error-border: oklch(0.739 0.115 19.5);
+  --feedback-error-text: oklch(0.287 0.118 29.2);
 
-  --nav-bg: oklch(0.18 0 90);
-  --nav-border: oklch(0.35 0 90);
-  --nav-item-bg-hover: oklch(0.24 0 90);
-  --nav-item-bg-active: oklch(0.28 0.037 240);
-  --nav-item-text: oklch(0.78 0 90);
-  --nav-item-text-active: oklch(0.84 0.097 234);
+  --nav-bg: oklch(1.000 0.000 89.9);
+  --nav-border: oklch(0.909 0.015 251.2);
+  --nav-item-bg: rgba(5, 110, 185, 0);
+  --nav-item-bg-hover: oklch(0.939 0.032 242.4);
+  --nav-item-bg-active: oklch(0.906 0.052 237.7);
+  --nav-item-text: oklch(0.400 0.029 250.5);
+  --nav-item-text-active: oklch(0.527 0.143 248.9);
 
-  --dataviz-1: oklch(0.58 0.144 249);
-  --dataviz-2: oklch(0.7 0.147 76);
-  --dataviz-3: oklch(0.58 0.144 249);
-  --dataviz-4: oklch(0.6 0.121 339);
-  --dataviz-5: oklch(0.6 0.122 39);
-  --dataviz-6: oklch(0.6 0.114 98);
+  --dataviz-1: oklch(0.527 0.143 248.9);
+  --dataviz-2: oklch(0.527 0.143 248.9);
+  --dataviz-3: oklch(0.527 0.143 248.9);
+  --dataviz-4: oklch(0.551 0.121 339.2);
+  --dataviz-5: oklch(0.550 0.122 38.9);
+  --dataviz-6: oklch(0.550 0.114 97.4);
 }
 
 html,

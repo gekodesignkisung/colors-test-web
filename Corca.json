@@ -1,0 +1,724 @@
+{
+  "surface": {
+    "page": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.991 0.002 247.8)",
+        "$valueDark": "oklch(0.991 0.002 247.8)"
+      }
+    },
+    "subtle": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.960 0.003 247.9)",
+        "$valueDark": "oklch(0.960 0.003 247.9)"
+      }
+    },
+    "card": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.949 0.003 264.5)",
+        "$valueDark": "oklch(0.949 0.003 264.5)"
+      }
+    },
+    "overlay": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "inverse": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.148 0.006 247.8)",
+        "$valueDark": "oklch(0.148 0.006 247.8)"
+      }
+    },
+    "skeleton": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.930 0.003 247.9)",
+        "$valueDark": "oklch(0.930 0.003 247.9)"
+      }
+    },
+    "backdrop": {
+      "background-default": {
+        "$type": "color",
+        "$value": "rgba(2,3,5,0.45)",
+        "$valueDark": "rgba(2,3,5,0.45)"
+      }
+    },
+    "item": {
+      "background-default": {
+        "$type": "color",
+        "$value": "rgba(5,110,185,0)",
+        "$valueDark": "rgba(5,110,185,0)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.959 0.009 247.9)",
+        "$valueDark": "oklch(0.959 0.009 247.9)"
+      },
+      "background-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.921 0.014 248.0)",
+        "$valueDark": "oklch(0.921 0.014 248.0)"
+      },
+      "background-selected": {
+        "$type": "color",
+        "$value": "oklch(0.929 0.022 250.2)",
+        "$valueDark": "oklch(0.929 0.022 250.2)"
+      },
+      "text-selected": {
+        "$type": "color",
+        "$value": "oklch(0.150 0.000 89.9)",
+        "$valueDark": "oklch(0.150 0.000 89.9)"
+      }
+    }
+  },
+  "border": {
+    "subtle": {
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.910 0.003 264.5)",
+        "$valueDark": "oklch(0.910 0.003 264.5)"
+      }
+    },
+    "default": {
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.841 0.005 247.9)",
+        "$valueDark": "oklch(0.841 0.005 247.9)"
+      }
+    },
+    "strong": {
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.700 0.009 248.0)",
+        "$valueDark": "oklch(0.700 0.009 248.0)"
+      }
+    },
+    "focus": {
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "inverse": {
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.279 0.007 248.1)",
+        "$valueDark": "oklch(0.279 0.007 248.1)"
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.181 0.002 197.0)",
+        "$valueDark": "oklch(0.181 0.002 197.0)"
+      }
+    },
+    "secondary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.378 0.002 247.9)",
+        "$valueDark": "oklch(0.378 0.002 247.9)"
+      }
+    },
+    "tertiary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.531 0.002 247.9)",
+        "$valueDark": "oklch(0.531 0.002 247.9)"
+      }
+    },
+    "disabled": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.630 0.003 264.5)",
+        "$valueDark": "oklch(0.480 0.003 228.8)"
+      }
+    },
+    "inverse": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.961 0.002 247.8)",
+        "$valueDark": "oklch(0.961 0.002 247.8)"
+      }
+    },
+    "link": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "oklch(0.452 0.138 252.5)",
+        "$valueDark": "oklch(0.452 0.138 252.5)"
+      }
+    },
+    "onAccent": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    }
+  },
+  "action": {
+    "primary": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.647 0.143 249.0)",
+        "$valueDark": "oklch(0.647 0.143 249.0)"
+      },
+      "background-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.414 0.135 254.6)",
+        "$valueDark": "oklch(0.414 0.135 254.6)"
+      },
+      "background-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.850 0.028 248.2)",
+        "$valueDark": "oklch(0.850 0.028 248.2)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-pressed": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.000 0.000 0.0)",
+        "$valueDark": "oklch(0.000 0.000 0.0)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "secondary": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.959 0.007 247.9)",
+        "$valueDark": "oklch(0.251 0.103 260.2)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.919 0.012 252.1)",
+        "$valueDark": "oklch(0.324 0.129 259.6)"
+      },
+      "background-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.870 0.015 251.2)",
+        "$valueDark": "oklch(0.392 0.143 257.7)"
+      },
+      "background-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.961 0.002 247.8)",
+        "$valueDark": "oklch(0.200 0.037 250.0)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.480 0.003 228.8)",
+        "$valueDark": "oklch(0.480 0.003 228.8)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.681 0.019 245.5)",
+        "$valueDark": "oklch(0.681 0.019 245.5)"
+      }
+    },
+    "ghost": {
+      "background-default": {
+        "$type": "color",
+        "$value": "rgba(5,110,185,0)",
+        "$valueDark": "rgba(5,110,185,0)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.951 0.005 247.9)",
+        "$valueDark": "oklch(0.221 0.028 247.0)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "destructive": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.480 0.137 20.0)",
+        "$valueDark": "oklch(0.480 0.137 20.0)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.549 0.137 19.9)",
+        "$valueDark": "oklch(0.549 0.137 19.9)"
+      },
+      "background-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.380 0.137 19.9)",
+        "$valueDark": "oklch(0.380 0.137 19.9)"
+      },
+      "background-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.801 0.037 20.1)",
+        "$valueDark": "oklch(0.801 0.037 20.1)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-pressed": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.000 0.000 0.0)",
+        "$valueDark": "oklch(0.000 0.000 0.0)"
+      }
+    },
+    "tertiary": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.920 0.017 248.0)",
+        "$valueDark": "oklch(0.272 0.128 262.2)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.870 0.026 250.0)",
+        "$valueDark": "oklch(0.347 0.153 261.3)"
+      },
+      "background-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.801 0.032 249.7)",
+        "$valueDark": "oklch(0.417 0.168 259.8)"
+      },
+      "background-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.950 0.004 236.5)",
+        "$valueDark": "oklch(0.221 0.034 248.1)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-pressed": {
+        "$type": "color",
+        "$value": "oklch(0.182 0.003 248.0)",
+        "$valueDark": "oklch(0.182 0.003 248.0)"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.551 0.003 228.8)",
+        "$valueDark": "oklch(0.551 0.003 228.8)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.650 0.026 248.2)",
+        "$valueDark": "oklch(0.650 0.026 248.2)"
+      }
+    }
+  },
+  "input": {
+    "default": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "background-focus": {
+        "$type": "color",
+        "$value": "oklch(0.981 0.005 247.9)",
+        "$valueDark": "oklch(0.981 0.005 247.9)"
+      },
+      "background-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.961 0.002 247.8)",
+        "$valueDark": "oklch(0.961 0.002 247.8)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.841 0.005 247.9)",
+        "$valueDark": "oklch(0.841 0.005 247.9)"
+      },
+      "border-focus": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      },
+      "border-error": {
+        "$type": "color",
+        "$value": "oklch(0.480 0.143 19.7)",
+        "$valueDark": "oklch(0.480 0.143 19.7)"
+      },
+      "border-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.909 0.002 247.8)",
+        "$valueDark": "oklch(0.909 0.002 247.8)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.121 0.004 245.5)",
+        "$valueDark": "oklch(0.121 0.004 245.5)"
+      },
+      "text-placeholder": {
+        "$type": "color",
+        "$value": "oklch(0.620 0.003 264.5)",
+        "$valueDark": "oklch(0.620 0.003 264.5)"
+      },
+      "text-disabled": {
+        "$type": "color",
+        "$value": "oklch(0.620 0.002 247.9)",
+        "$valueDark": "oklch(0.620 0.002 247.9)"
+      }
+    }
+  },
+  "feedback": {
+    "info": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.937 0.041 223.9)",
+        "$valueDark": "oklch(0.937 0.041 223.9)"
+      },
+      "background-bold": {
+        "$type": "color",
+        "$value": "oklch(0.485 0.121 244.5)",
+        "$valueDark": "oklch(0.485 0.121 244.5)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.739 0.086 240.4)",
+        "$valueDark": "oklch(0.739 0.086 240.4)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.268 0.104 259.0)",
+        "$valueDark": "oklch(0.268 0.104 259.0)"
+      }
+    },
+    "success": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.940 0.051 145.2)",
+        "$valueDark": "oklch(0.940 0.051 145.2)"
+      },
+      "background-bold": {
+        "$type": "color",
+        "$value": "oklch(0.480 0.143 144.9)",
+        "$valueDark": "oklch(0.480 0.143 144.9)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.740 0.101 144.9)",
+        "$valueDark": "oklch(0.740 0.101 144.9)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.268 0.091 142.5)",
+        "$valueDark": "oklch(0.268 0.091 142.5)"
+      }
+    },
+    "warning": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.933 0.060 79.1)",
+        "$valueDark": "oklch(0.933 0.060 79.1)"
+      },
+      "background-bold": {
+        "$type": "color",
+        "$value": "oklch(0.683 0.153 65.3)",
+        "$valueDark": "oklch(0.683 0.153 65.3)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.739 0.114 71.9)",
+        "$valueDark": "oklch(0.739 0.114 71.9)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.257 0.105 29.2)",
+        "$valueDark": "oklch(0.257 0.105 29.2)"
+      }
+    },
+    "error": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.929 0.036 22.1)",
+        "$valueDark": "oklch(0.929 0.036 22.1)"
+      },
+      "background-bold": {
+        "$type": "color",
+        "$value": "oklch(0.481 0.157 19.8)",
+        "$valueDark": "oklch(0.481 0.157 19.8)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.739 0.115 19.5)",
+        "$valueDark": "oklch(0.739 0.115 19.5)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.287 0.118 29.2)",
+        "$valueDark": "oklch(0.287 0.118 29.2)"
+      }
+    }
+  },
+  "brand": {
+    "accent": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.947 0.032 230.2)",
+        "$valueDark": "oklch(0.947 0.032 230.2)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.906 0.052 237.7)",
+        "$valueDark": "oklch(0.906 0.052 237.7)"
+      }
+    },
+    "solid": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.587 0.144 249.2)",
+        "$valueDark": "oklch(0.587 0.144 249.2)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "subtle": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.331 0.131 259.4)",
+        "$valueDark": "oklch(0.720 0.130 249.2)"
+      }
+    },
+    "muted": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.521 0.085 248.2)",
+        "$valueDark": "oklch(0.701 0.072 248.9)"
+      }
+    }
+  },
+  "nav": {
+    "default": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      },
+      "border-default": {
+        "$type": "color",
+        "$value": "oklch(0.909 0.015 251.2)",
+        "$valueDark": "oklch(0.909 0.015 251.2)"
+      }
+    },
+    "item": {
+      "background-default": {
+        "$type": "color",
+        "$value": "rgba(5,110,185,0)",
+        "$valueDark": "rgba(5,110,185,0)"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "oklch(0.939 0.032 242.4)",
+        "$valueDark": "oklch(0.939 0.032 242.4)"
+      },
+      "background-active": {
+        "$type": "color",
+        "$value": "oklch(0.906 0.052 237.7)",
+        "$valueDark": "oklch(0.906 0.052 237.7)"
+      },
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.400 0.029 250.5)",
+        "$valueDark": "oklch(0.400 0.029 250.5)"
+      },
+      "text-active": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    }
+  },
+  "on": {
+    "primary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "secondary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.000 0.000 0.0)",
+        "$valueDark": "oklch(0.000 0.000 0.0)"
+      }
+    },
+    "tertiary": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.000 0.000 0.0)",
+        "$valueDark": "oklch(0.000 0.000 0.0)"
+      }
+    },
+    "surface": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.121 0.004 245.5)",
+        "$valueDark": "oklch(0.121 0.004 245.5)"
+      },
+      "text-muted": {
+        "$type": "color",
+        "$value": "oklch(0.400 0.006 248.0)",
+        "$valueDark": "oklch(0.400 0.006 248.0)"
+      }
+    },
+    "inverse": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(0.961 0.002 247.8)",
+        "$valueDark": "oklch(0.961 0.002 247.8)"
+      }
+    },
+    "error": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "success": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "warning": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    },
+    "info": {
+      "text-default": {
+        "$type": "color",
+        "$value": "oklch(1.000 0.000 89.9)",
+        "$valueDark": "oklch(1.000 0.000 89.9)"
+      }
+    }
+  },
+  "dataviz": {
+    "series1": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "series2": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "series3": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.527 0.143 248.9)",
+        "$valueDark": "oklch(0.527 0.143 248.9)"
+      }
+    },
+    "series4": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.551 0.121 339.2)",
+        "$valueDark": "oklch(0.551 0.121 339.2)"
+      }
+    },
+    "series5": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.550 0.122 38.9)",
+        "$valueDark": "oklch(0.550 0.122 38.9)"
+      }
+    },
+    "series6": {
+      "background-default": {
+        "$type": "color",
+        "$value": "oklch(0.550 0.114 97.4)",
+        "$valueDark": "oklch(0.550 0.114 97.4)"
+      }
+    }
+  }
+}
