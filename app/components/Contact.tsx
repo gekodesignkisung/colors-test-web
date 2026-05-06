@@ -11,21 +11,21 @@ export default function Contact() {
   const emailError = email.length > 0 && !email.includes("@");
 
   return (
-    <section className="py-24 md:py-32 bg-surface-page">
-      <div className="max-w-container mx-auto px-6">
-        <div className="grid md:grid-cols-[1fr_1.2fr] gap-12 items-start">
+    <section className="py-16 md:py-32 bg-surface-page">
+      <div className="max-w-container mx-auto px-4 md:px-6">
+        <div className="grid md:grid-cols-[1fr_1.2fr] gap-8 md:gap-12 items-start">
           <div>
             <div className="inline-flex items-center px-3 py-1 bg-surface-subtle rounded-full mb-4">
               <span className="text-xs font-semibold text-text-tertiary">
                 CONTACT
               </span>
             </div>
-            <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-4">
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-3 md:mb-4">
               함께 만들어갈
               <br />
               이야기를 들려주세요
             </h2>
-            <p className="text-lg text-text-secondary mb-8">
+            <p className="text-base md:text-lg text-text-secondary mb-6 md:mb-8">
               제품 문의, 협업 제안, 채용 문의까지. 코르카 팀이 직접 답변드려요.
             </p>
 
@@ -130,7 +130,7 @@ export default function Contact() {
           </div>
 
           <div
-            className="p-6 md:p-8 rounded-3xl border"
+            className="p-5 md:p-8 rounded-2xl md:rounded-3xl border"
             style={{
               backgroundColor: "var(--surface-card)",
               borderColor: "var(--border-subtle)",

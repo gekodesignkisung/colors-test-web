@@ -20,10 +20,10 @@ const NAV_ITEMS = [
 export default function DataShowcase() {
   return (
     <section
-      className="py-24 md:py-32"
+      className="py-16 md:py-32"
       style={{ backgroundColor: "var(--surface-subtle)" }}
     >
-      <div className="max-w-container mx-auto px-6">
+      <div className="max-w-container mx-auto px-4 md:px-6">
         <div className="mb-14 max-w-2xl">
           <div
             className="inline-flex items-center px-3 py-1 rounded-full mb-4"
@@ -33,10 +33,10 @@ export default function DataShowcase() {
               DASHBOARD
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-4">
+          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-3 md:mb-4">
             숫자가 말해주는 변화
           </h2>
-          <p className="text-lg text-text-secondary">
+          <p className="text-base md:text-lg text-text-secondary">
             코르카의 AI가 만든 실제 성과를 한 눈에 살펴보세요.
           </p>
         </div>
@@ -50,32 +50,32 @@ export default function DataShowcase() {
         >
           <div className="grid md:grid-cols-[240px_1fr]">
             <aside
-              className="p-4 border-b md:border-b-0 md:border-r"
+              className="p-3 md:p-4 border-b md:border-b-0 md:border-r"
               style={{
                 backgroundColor: "var(--nav-bg)",
                 borderColor: "var(--nav-border)",
               }}
             >
-              <div className="flex items-center gap-2 px-3 py-2 mb-4">
+              <div className="flex items-center gap-2 px-2 md:px-3 py-1.5 md:py-2 mb-3 md:mb-4">
                 <div
-                  className="w-7 h-7 rounded-lg flex items-center justify-center"
+                  className="w-6 h-6 md:w-7 md:h-7 rounded-lg flex items-center justify-center"
                   style={{
                     background:
                       "linear-gradient(135deg, var(--brand-solid-bg), var(--action-primary-bg-pressed))",
                   }}
                 >
-                  <span className="text-white font-bold text-xs">C</span>
+                  <span className="text-white font-bold text-[10px] md:text-xs">C</span>
                 </div>
-                <span className="font-bold text-sm text-text-primary">
+                <span className="font-bold text-xs md:text-sm text-text-primary">
                   Corca OS
                 </span>
               </div>
 
-              <ul className="space-y-1">
+              <ul className="flex md:block gap-1 md:gap-0 md:space-y-1 overflow-x-auto -mx-3 md:mx-0 px-3 md:px-0 pb-1 md:pb-0 scrollbar-hide">
                 {NAV_ITEMS.map((n) => (
-                  <li key={n.label}>
+                  <li key={n.label} className="shrink-0 md:shrink">
                     <button
-                      className="w-full flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium transition-colors focus-ring"
+                      className="md:w-full inline-flex md:flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-colors focus-ring whitespace-nowrap"
                       style={
                         n.active
                           ? {
@@ -115,7 +115,7 @@ export default function DataShowcase() {
               </ul>
 
               <div
-                className="mt-6 pt-4 border-t"
+                className="hidden md:block mt-6 pt-4 border-t"
                 style={{ borderColor: "var(--nav-border)" }}
               >
                 <div
@@ -146,10 +146,10 @@ export default function DataShowcase() {
               </div>
             </aside>
 
-            <div className="p-6 md:p-8">
-              <div className="flex items-center justify-between mb-6">
+            <div className="p-5 md:p-8">
+              <div className="flex items-center justify-between mb-5 md:mb-6">
                 <div>
-                  <h3 className="text-xl font-bold text-text-primary">
+                  <h3 className="text-lg md:text-xl font-bold text-text-primary">
                     KPI Overview
                   </h3>
                   <p className="text-xs text-text-tertiary mt-0.5">

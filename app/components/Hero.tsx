@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="absolute inset-0 hero-grid pointer-events-none" />
 
       <div
-        className="orb-1 absolute -top-24 -left-32 w-[520px] h-[520px] rounded-full pointer-events-none"
+        className="orb-1 absolute -top-16 -left-20 w-[280px] h-[280px] md:w-[520px] md:h-[520px] md:-top-24 md:-left-32 rounded-full pointer-events-none"
         style={{
           background:
             "radial-gradient(circle, rgba(49,130,246,0.45), transparent 70%)",
@@ -23,7 +23,7 @@ export default function Hero() {
         }}
       />
       <div
-        className="orb-2 absolute top-40 right-0 w-[600px] h-[600px] rounded-full pointer-events-none"
+        className="orb-2 absolute top-32 -right-20 w-[320px] h-[320px] md:w-[600px] md:h-[600px] md:top-40 md:right-0 rounded-full pointer-events-none"
         style={{
           background:
             "radial-gradient(circle, rgba(0,0,107,0.7), transparent 70%)",
@@ -39,7 +39,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="max-w-container mx-auto px-6 relative">
+      <div className="max-w-container mx-auto px-4 md:px-6 relative">
         <div
           className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full mb-6 fade-up border hero-badge-shimmer"
           style={{ borderColor: "rgba(132,206,255,0.25)" }}
@@ -74,12 +74,12 @@ export default function Hero() {
         </div>
 
         <h1
-          className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] mb-5 fade-up"
+          className="text-[34px] md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] md:leading-[1.05] mb-5 fade-up"
           style={{ animationDelay: "0.1s", color: "#ffffff" }}
         >
           코르카는 <span className="hero-text-gradient">AI 기술</span>로
-          <br />
-          세상을 바꾸고 있습니다
+          <br className="hidden md:inline" />
+          {" "}세상을 바꾸고 있습니다
         </h1>
 
         <p
@@ -96,7 +96,7 @@ export default function Hero() {
         >
           <a
             href="#products"
-            className="group relative inline-flex items-center justify-center px-7 py-4 font-semibold rounded-xl transition-all overflow-hidden"
+            className="group relative inline-flex items-center justify-center w-full sm:w-auto px-7 py-3.5 md:py-4 font-semibold rounded-xl transition-all overflow-hidden"
             style={{
               background: "linear-gradient(135deg, #3485f9 0%, #176cde 100%)",
               color: "#ffffff",
@@ -126,7 +126,7 @@ export default function Hero() {
           </a>
           <a
             href="#"
-            className="inline-flex items-center justify-center px-7 py-4 font-semibold rounded-xl transition-all border backdrop-blur-sm"
+            className="inline-flex items-center justify-center w-full sm:w-auto px-7 py-3.5 md:py-4 font-semibold rounded-xl transition-all border backdrop-blur-sm"
             style={{
               color: "#edefef",
               borderColor: "rgba(255,255,255,0.15)",
@@ -149,7 +149,7 @@ export default function Hero() {
         </div>
 
         <div
-          className="mt-14 grid grid-cols-3 gap-6 md:gap-12 max-w-2xl fade-up"
+          className="mt-12 md:mt-14 grid grid-cols-3 gap-3 md:gap-12 max-w-2xl fade-up"
           style={{ animationDelay: "0.4s" }}
         >
           {[
@@ -163,20 +163,20 @@ export default function Hero() {
           ].map((s) => (
             <div
               key={s.label}
-              className="relative pl-5"
+              className="relative pl-3 md:pl-5"
               style={{
                 borderLeft: "1px solid rgba(255,255,255,0.08)",
               }}
             >
               <div
-                className="absolute left-0 top-0 w-px h-8"
+                className="absolute left-0 top-0 w-px h-7 md:h-8"
                 style={{
                   background:
                     "linear-gradient(180deg, #84ceff, transparent)",
                 }}
               />
               <div
-                className="text-2xl md:text-4xl font-extrabold mb-2 tracking-tight"
+                className="text-xl sm:text-2xl md:text-4xl font-extrabold mb-1.5 md:mb-2 tracking-tight"
                 style={{ color: "#ffffff" }}
               >
                 {s.metric}
@@ -185,7 +185,7 @@ export default function Hero() {
                 )}
               </div>
               <div
-                className="text-xs md:text-sm leading-relaxed whitespace-pre-line"
+                className="text-[11px] md:text-sm leading-snug md:leading-relaxed whitespace-pre-line"
                 style={{ color: "rgba(237,239,239,0.55)" }}
               >
                 {s.label}
@@ -196,17 +196,17 @@ export default function Hero() {
       </div>
 
       <div
-        className="relative mt-16 py-5 overflow-hidden"
+        className="relative mt-12 md:mt-16 py-4 md:py-5 overflow-hidden"
         style={{
           borderTop: "1px solid rgba(255,255,255,0.06)",
           borderBottom: "1px solid rgba(255,255,255,0.06)",
         }}
       >
-        <div className="flex ticker-track whitespace-nowrap gap-16">
+        <div className="flex ticker-track whitespace-nowrap gap-10 md:gap-16">
           {[...LOGOS, ...LOGOS].map((logo, i) => (
             <span
               key={i}
-              className="text-xl md:text-2xl font-bold tracking-tight shrink-0"
+              className="text-base md:text-2xl font-bold tracking-tight shrink-0"
               style={{ color: "rgba(237,239,239,0.35)" }}
             >
               {logo}

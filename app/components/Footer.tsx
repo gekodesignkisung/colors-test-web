@@ -1,8 +1,8 @@
 export default function Footer() {
   return (
     <footer className="border-t border-border-subtle bg-surface-subtle">
-      <div className="max-w-container mx-auto px-6 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+      <div className="max-w-container mx-auto px-4 md:px-6 py-12 md:py-16">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-10 md:mb-12">
           <div className="col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-solid to-action-primary-pressed flex items-center justify-center">

@@ -37,34 +37,34 @@ const VALUES = [
 export default function Achievements() {
   return (
     <>
-      <section className="py-24 md:py-32 bg-surface-subtle">
-        <div className="max-w-container mx-auto px-6">
-          <div className="mb-16 max-w-2xl">
+      <section className="py-16 md:py-32 bg-surface-subtle">
+        <div className="max-w-container mx-auto px-4 md:px-6">
+          <div className="mb-10 md:mb-16 max-w-2xl">
             <div className="inline-flex items-center px-3 py-1 bg-surface-card rounded-full mb-4">
               <span className="text-xs font-semibold text-text-tertiary">
                 CULTURE
               </span>
             </div>
-            <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-4">
+            <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-3 md:mb-4">
               이렇게 일해요
             </h2>
-            <p className="text-lg text-text-secondary">
+            <p className="text-base md:text-lg text-text-secondary">
               코르카 사람들이 함께 지키는 세 가지 원칙.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-4 md:gap-6">
             {VALUES.map((v, i) => (
               <div
                 key={v.title}
-                className="p-8 bg-surface-card border border-border-subtle rounded-3xl"
+                className="p-6 md:p-8 bg-surface-card border border-border-subtle rounded-2xl md:rounded-3xl"
               >
-                <div className="w-10 h-10 rounded-xl bg-brand-accent flex items-center justify-center mb-6">
+                <div className="w-10 h-10 rounded-xl bg-brand-accent flex items-center justify-center mb-5 md:mb-6">
                   <span className="text-brand-subtle font-bold">
                     0{i + 1}
                   </span>
                 </div>
-                <h3 className="text-xl md:text-2xl font-bold text-text-primary leading-tight whitespace-pre-line mb-3">
+                <h3 className="text-lg md:text-2xl font-bold text-text-primary leading-tight whitespace-pre-line mb-2 md:mb-3">
                   {v.title}
                 </h3>
                 <p className="text-sm text-text-secondary leading-relaxed">
@@ -76,16 +76,16 @@ export default function Achievements() {
         </div>
       </section>
 
-      <section className="py-24 md:py-32 bg-surface-page">
-        <div className="max-w-container mx-auto px-6">
-          <div className="flex items-end justify-between mb-12">
+      <section className="py-16 md:py-32 bg-surface-page">
+        <div className="max-w-container mx-auto px-4 md:px-6">
+          <div className="flex items-end justify-between mb-8 md:mb-12">
             <div>
               <div className="inline-flex items-center px-3 py-1 bg-surface-subtle rounded-full mb-4">
                 <span className="text-xs font-semibold text-text-tertiary">
                   NEWS
                 </span>
               </div>
-              <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
+              <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight">
                 뉴스 & 성과
               </h2>
             </div>
@@ -108,11 +108,11 @@ export default function Achievements() {
             </a>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-3 gap-4 md:gap-6">
             {NEWS.map((n) => (
               <article
                 key={n.title}
-                className="group p-8 bg-surface-card border border-border-subtle rounded-3xl hover:border-border-default hover:-translate-y-1 transition-all duration-300"
+                className="group p-6 md:p-8 bg-surface-card border border-border-subtle rounded-2xl md:rounded-3xl hover:border-border-default md:hover:-translate-y-1 transition-all duration-300"
               >
                 <div className="flex items-center gap-2 mb-4">
                   <span className="text-xs font-bold text-brand-subtle">
@@ -133,17 +133,17 @@ export default function Achievements() {
         </div>
       </section>
 
-      <section className="py-24 bg-surface-inverse">
-        <div className="max-w-container mx-auto px-6 text-center">
-          <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.1] mb-6" style={{ color: "var(--text-inverse)" }}>
+      <section className="py-16 md:py-24 bg-surface-inverse">
+        <div className="max-w-container mx-auto px-4 md:px-6 text-center">
+          <h2 className="text-3xl md:text-6xl font-extrabold tracking-tight leading-[1.15] md:leading-[1.1] mb-5 md:mb-6" style={{ color: "var(--text-inverse)" }}>
             우리와 함께
             <br />
             세상을 바꿔갈 사람을 찾습니다
           </h2>
-          <p className="text-lg mb-10 max-w-xl mx-auto" style={{ color: "var(--text-inverse)", opacity: 0.75 }}>
+          <p className="text-base md:text-lg mb-8 md:mb-10 max-w-xl mx-auto" style={{ color: "var(--text-inverse)", opacity: 0.75 }}>
             코르카가 앞으로 만들어갈 변화의 주인공이 되어주세요.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
+          <div className="flex flex-col sm:flex-row gap-3 sm:justify-center">
             <a
               href="#"
               className="inline-flex items-center justify-center px-6 py-3.5 bg-brand-solid hover:bg-brand-solid-hover text-white font-semibold rounded-xl transition-colors"

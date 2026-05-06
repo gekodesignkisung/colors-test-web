@@ -39,35 +39,35 @@ const PRODUCTS = [
 
 export default function Products() {
   return (
-    <section id="products" className="py-24 md:py-32 bg-surface-page">
-      <div className="max-w-container mx-auto px-6">
-        <div className="mb-16 max-w-2xl">
+    <section id="products" className="py-16 md:py-32 bg-surface-page">
+      <div className="max-w-container mx-auto px-4 md:px-6">
+        <div className="mb-10 md:mb-16 max-w-2xl">
           <div className="inline-flex items-center px-3 py-1 bg-surface-subtle rounded-full mb-4">
             <span className="text-xs font-semibold text-text-tertiary">
               PRODUCTS
             </span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-4">
+          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-text-primary leading-tight mb-3 md:mb-4">
             일상과 일의 경계를
             <br />
             AI로 다시 그립니다
           </h2>
-          <p className="text-lg text-text-secondary">
+          <p className="text-base md:text-lg text-text-secondary">
             연구, 생산성, 개인화된 경험까지. 코르카가 만드는 네 가지 제품.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-4 md:gap-6">
           {PRODUCTS.map((p) => (
             <article
               key={p.name}
-              className="group relative p-8 md:p-10 bg-surface-card border border-border-subtle rounded-3xl hover:border-border-default hover:-translate-y-1 transition-all duration-300 overflow-hidden"
+              className="group relative p-6 md:p-10 bg-surface-card border border-border-subtle rounded-2xl md:rounded-3xl hover:border-border-default md:hover:-translate-y-1 transition-all duration-300 overflow-hidden"
             >
               <div
                 className={`absolute inset-0 bg-gradient-to-br ${p.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
               />
               <div className="relative">
-                <div className="flex items-center justify-between mb-6">
+                <div className="flex items-center justify-between mb-5 md:mb-6">
                   <span
                     className={`inline-flex px-2.5 py-1 rounded-md text-[11px] font-bold tracking-wider ${p.badge}`}
                   >
@@ -78,15 +78,15 @@ export default function Products() {
                   </span>
                 </div>
 
-                <h3 className="text-3xl md:text-4xl font-extrabold text-text-primary tracking-tight leading-[1.15] whitespace-pre-line mb-5">
+                <h3 className="text-[26px] md:text-4xl font-extrabold text-text-primary tracking-tight leading-[1.15] whitespace-pre-line mb-4 md:mb-5">
                   {p.title}
                 </h3>
 
-                <p className="text-base text-text-secondary leading-relaxed mb-8">
+                <p className="text-sm md:text-base text-text-secondary leading-relaxed mb-6 md:mb-8">
                   {p.desc}
                 </p>
 
-                <ul className="space-y-2 mb-8">
+                <ul className="space-y-2 mb-6 md:mb-8">
                   {p.features.map((f) => (
                     <li
                       key={f}
